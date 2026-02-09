@@ -1,0 +1,8 @@
+{
+  "hotkey": "ctrl+shift+.",
+  "stable_duration": 5.0,
+  "capture_interval": 0.5,
+  "change_threshold": 0.01,
+  "sound_file": "jobs-done.mp3",
+  "last_process": ""
+}
